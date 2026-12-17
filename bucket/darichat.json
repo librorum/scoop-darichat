@@ -1,13 +1,13 @@
 {
-    "version": "3.7.2",
+    "version": "3.7.3",
     "description": "Team chat with translation and AI",
     "homepage": "https://darichat.com/",
     "license": "Proprietary",
     "notes": "앱이 스스로 업데이트한다.",
     "architecture": {
         "64bit": {
-            "url": "https://darichat.com/api/file/download/darichat-3.7.2-win-x64.zip",
-            "hash": "90ad57b6021d274d758400f622f7d4f0923d63df992da2d741f90f8167dc35d8"
+            "url": "https://darichat.com/api/file/download/darichat-3.7.3-win-x64.zip",
+            "hash": "eeef581ea413d99e729b9e087bac6563268b97054d123e4e50f97cf095550d21"
         }
     },
     "extract_dir": "다리챗-win32-x64",
